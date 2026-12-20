@@ -1,0 +1,367 @@
+html, 
+html {
+    scroll-behavior: smooth;
+}
+body {
+  margin: 0px;
+  padding: 0px;
+  font-size: 16px; 
+  font-family: Arial, Helvetica, sans-serif;
+}
+.wrapper {
+  max-width: 1024px;
+  margin:  auto;
+  padding: 0px 10px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap');
+.logo {
+    font-family: 'Fredoka', sans-serif;  
+    font-weight: 600;       
+    font-size: 20px;        
+    color: #D9F9DF;          
+    white-space: nowrap; 
+}
+nav > .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* agar logo dan menu sejajar di tengah */
+    font-size: 15px;
+}
+nav {
+    background-color: #B5BAFF;
+    color:#fff;
+    padding: 10px 0px;}
+nav  > .wrapper {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+}
+
+.menu {
+    width: auto;
+}
+
+.menu > ul {
+    display: flex;
+    gap: 25px; 
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
+.menu > ul > li > a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    min-height: 80vh;
+}
+
+/* Bagian Teks (Kiri) */
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text .sapaan {
+    color: #9FA1FF;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #0f172a;
+    margin: 0 0 10px 0;
+}
+
+.hero-text .kampus {
+    font-size: 18px;
+    color: #334155;
+    margin-bottom: 15px;
+}
+
+.hero-text .deskripsi {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn-hubungi {
+    display: inline-block;
+    background-color: #9FA1FF;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Bagian Foto (Kanan) */
+.hero-image img {
+    width: 320px; /* Ubah angka ini jika foto kurang besar/kecil */
+    max-width: 100%;
+    height: auto;
+}
+/* Wadah utama foto & aksesoris */
+.hero-image {
+    position: relative;
+    width: 380px;
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+/* Foto Profil Utama */
+.profile-img {
+    position: relative;
+    z-index: 2; 
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0 0 180px 180px; /* Membuat bagian bawah agak melengkung rapi */
+}
+
+/* 1. Bentuk Blob / Organik Ungu di Belakang Foto */
+.blob-bg {
+    position: absolute;
+    z-index: 1;
+    width: 350px;
+    height: 360px;
+    bottom: 0;
+    background: linear-gradient(135deg, #c084fc, #7e22ce);
+    border-radius: 62% 38% 46% 54% / 60% 63% 37% 40%;
+    box-shadow: 0 15px 35px rgba(126, 34, 206, 0.25);
+}
+
+/* 2. Pola Titik-titik (Dot Pattern) di Kiri Atas */
+.dot-pattern {
+    position: absolute;
+    z-index: 0;
+    top: 20px;
+    left: -20px;
+    width: 110px;
+    height: 110px;
+    background-image: radial-gradient(#a78bfa 2.5px, transparent 2.5px);
+    background-size: 16px 16px;
+    opacity: 0.7;
+}
+
+/* 3. Badge Melayang: "Creative & Enthusiastic" */
+.floating-badge {
+    position: absolute;
+    z-index: 3;
+    top: 120px;
+    right: -35px;
+    background: #ffffff;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    animation: melayang 3s ease-in-out infinite;
+}
+
+/* 4. Ikon Coding "</>" di Kanan Bawah */
+.floating-code {
+    position: absolute;
+    z-index: 3;
+    bottom: 100px;
+    right: -15px;
+    background: #ffffff;
+    color: #6b21e8;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: rotate(10deg);
+    animation: melayang 4s ease-in-out infinite reverse;
+}
+
+/* 5. Kartu Mini Glassmorphism di Kiri Bawah */
+.floating-card {
+    position: absolute;
+    z-index: 3;
+    bottom: 45px;
+    left: -40px;
+    width: 140px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card-dots {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.card-dots .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+.dot.red { background: #ef4444; }
+.dot.yellow { background: #eab308; }
+.dot.green { background: #22c55e; }
+
+.card-lines span {
+    display: block;
+    height: 6px;
+    background: rgba(107, 33, 232, 0.2);
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+.card-lines span:last-child {
+    width: 65%;
+    margin-bottom: 0;
+}
+
+/* 6. Bintang (Sparkle) & Bentuk Geometris Kecil */
+.sparkle {
+    position: absolute;
+    color: #facc15;
+    font-weight: bold;
+    z-index: 2;
+}
+.s1 { top: 25px; right: 20px; font-size: 28px; }
+.s2 { top: 55px; right: 0px; font-size: 16px; color: #f59e0b; }
+
+.circle-deco {
+    position: absolute;
+    z-index: 2;
+    bottom: 20px;
+    left: 20px;
+    width: 12px;
+    height: 12px;
+    border: 3px solid #a78bfa;
+    border-radius: 50%;
+}
+
+.plus-deco {
+    position: absolute;
+    z-index: 2;
+    top: 210px;
+    right: -30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #8b5cf6;
+}
+
+/* Animasi naik-turun pelan untuk aksesoris */
+@keyframes melayang {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+} 
+.tentang-saya {
+    padding: 60px 10%;
+    min-height: 80vh;
+    background-color: #f8fafc; 
+}
+
+.tentang-saya h2 {
+    color: #9FA1FF;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.tentang-saya p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 700px; /* Supaya baris teks tidak terlalu panjang */
+}
+section {
+    scroll-margin-top: 80px;
+}
+.portofolio {
+    padding: 60px 10%;
+    min-height: 80vh;
+    background-color: #f8fafc; 
+}
+.portofolio h2 {
+    color: #9FA1FF;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.portofolio p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 700px; 
+}
+.pendidikan {
+    padding: 50px 10%;
+    min-height: 80vh;
+    background-color: #f8fafc; 
+}   
+.pendidikan h2 {
+    color: #9FA1FF;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.pendidikan p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 700px; 
+}
+.pengalaman {
+    padding: 50px 10%;
+    min-height: 80vh;
+    background-color: #f8fafc;
+}
+.pengalaman h2 {
+    color: #9FA1FF;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.pengalaman p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 700px;
+}
+
+.kontak {
+    padding: 20px 10%;
+    min-height: 80vh;
+    background-color: #f8fafc;
+}
+.kontak h2 {
+    color: #9FA1FF;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.kontak p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 700px;
+}
+/* gambar portofolio */
+.foto-portofolio1 {
+    width: 100%;
+    max-width: 600px; 
+    height: auto;     
+    display: block;
+    margin: 0 auto;  
+    border-radius: 12px;
+}
